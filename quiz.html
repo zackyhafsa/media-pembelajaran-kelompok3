@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Quiz Matematika</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- backsound -->
+  <audio id="bgMusic" loop>
+    <source src="sound/backsound.mp3" type="audio/mpeg">
+  </audio>
+
+  <header>
+
+    <h1>🎮 Quiz Matematika</h1>
+
+  </header>
+
+  <nav>
+
+   <a href="index.html"
+   onclick="goPage(event, 'index.html')">
+
+   🏠 Menu
+
+</a>
+  </nav>
+
+  <section class="quiz-section">
+
+  <div class="quiz-box">
+    <p>1. 27 + 15 = ?</p>
+
+    <button onclick="cekJawaban(this,true)">42</button>
+    <button onclick="cekJawaban(this,false)">40</button>
+    <button onclick="cekJawaban(this,false)">45</button>
+  </div>
+
+  <div class="quiz-box">
+    <p>2. 46 + 23 = ?</p>
+
+    <button onclick="cekJawaban(this,false)">67</button>
+    <button onclick="cekJawaban(this,true)">69</button>
+    <button onclick="cekJawaban(this,false)">71</button>
+  </div>
+
+  <div class="quiz-box">
+    <p>3. 78 − 34 = ?</p>
+
+    <button onclick="cekJawaban(this,false)">42</button>
+    <button onclick="cekJawaban(this,true)">44</button>
+    <button onclick="cekJawaban(this,false)">46</button>
+  </div>
+
+  <div class="quiz-box">
+    <p>4. 90 − 27 = ?</p>
+
+    <button onclick="cekJawaban(this,false)">61</button>
+    <button onclick="cekJawaban(this,true)">63</button>
+    <button onclick="cekJawaban(this,false)">65</button>
+  </div>
+
+  <div class="quiz-box">
+    <p>5. 38 + 42 = ?</p>
+
+    <button onclick="cekJawaban(this,false)">78</button>
+    <button onclick="cekJawaban(this,true)">80</button>
+    <button onclick="cekJawaban(this,false)">82</button>
+  </div>
+
+  <div class="quiz-box">
+    <p>6. Siti memiliki 35 buah jeruk. Ibu membeli lagi 24 buah jeruk. Berapa jumlah jeruk Siti sekarang?</p>
+
+    <input type="text" id="essay1" placeholder="Tulis jawaban">
+
+    <button onclick="cekEssay('essay1','59')">
+      Cek Jawaban
+    </button>
+  </div>
+
+  <div class="quiz-box">
+    <p>7. Di perpustakaan terdapat 82 buku cerita. Sebanyak 19 buku dipinjam siswa. Berapa buku cerita yang masih ada di perpustakaan?</p>
+
+    <input type="text" id="essay2" placeholder="Tulis jawaban">
+
+    <button onclick="cekEssay('essay2','63')">
+      Cek Jawaban
+    </button>
+  </div>
+
+  <div class="quiz-box">
+    <p>8. Pak Budi memanen 47 buah mangga pada hari Senin dan 28 buah mangga pada hari Selasa. Berapa jumlah mangga yang dipanen selama dua hari?</p>
+
+    <input type="text" id="essay3" placeholder="Tulis jawaban">
+
+    <button onclick="cekEssay('essay3','75')">
+      Cek Jawaban
+    </button>
+  </div>
+
+  <div class="quiz-box">
+    <p>9. 45 + .... = 72</p>
+
+    <input type="text" id="essay4" placeholder="Tulis jawaban">
+
+    <button onclick="cekEssay('essay4','27')">
+      Cek Jawaban
+    </button>
+  </div>
+
+  <div class="quiz-box">
+    <p>10. .... − 18 = 36</p>
+
+    <input type="text" id="essay5" placeholder="Tulis jawaban">
+
+    <button onclick="cekEssay('essay5','54')">
+      Cek Jawaban
+    </button>
+  </div>
+
+  <h2 id="score">
+    Skor: 0
+  </h2>
+
+</section>
+
+  <script src="script.js"></script>
+
+  <script>
+
+    document.body.addEventListener("click", function(){
+
+      let music = document.getElementById("bgMusic");
+
+      music.volume = 0.3;
+
+      music.play();
+
+    }, { once:true });
+
+  </script>
+
+</body>
+</html>

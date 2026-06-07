@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Materi Matematika</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- backsound -->
+  <audio id="bgMusic" loop>
+    <source src="sound/backsound.mp3" type="audio/mpeg">
+  </audio>
+
+  <header>
+
+    <h1>📖 Materi Pembelajaran</h1>
+
+  </header>
+
+  <nav>
+
+   <a href="index.html"
+   onclick="goPage(event, 'index.html')">
+
+   🏠 Menu
+
+</a>
+
+    <a href="video/materi.mp4">
+
+      🎥 Video
+
+    </a>
+
+  </nav>
+
+  <section class="container">
+
+    <div class="card">
+
+      <h2>✨ Apa Itu Penjumlahan?</h2>
+
+      <p>
+        Penjumlahan adalah cara menggabungkan angka menjadi satu jumlah.
+      </p>
+
+      <div class="contoh">
+
+        30 + 20 = <span>50</span>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <h2>🌟 Penjumlahan Tanpa Menyimpan</h2>
+
+      <p>
+        Digunakan jika hasil penjumlahan tidak lebih dari 9.
+      </p>
+
+      <div class="contoh">
+
+        24 + 13 = <span>37</span>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <h2>💡 Penjumlahan Dengan Menyimpan</h2>
+
+      <p>
+        Digunakan jika hasil penjumlahan mencapai 10 atau lebih.
+      </p>
+
+      <div class="contoh">
+
+        38 + 15 = <span>53</span>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <h2>➖ Apa Itu Pengurangan?</h2>
+
+      <p>
+        Pengurangan adalah cara mengurangi angka untuk mencari selisih.
+      </p>
+
+      <div class="contoh">
+
+        72 - 37 = <span>35</span>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <h2>🎯 Manfaat Matematika</h2>
+
+      <ul>
+
+        <li>🛒 Berbelanja</li>
+        <li>💰 Mengatur uang</li>
+        <li>🍎 Membagikan makanan</li>
+        <li>🎁 Menghitung benda</li>
+
+      </ul>
+
+    </div>
+
+  </section>
+
+  
+
+  <script src="script.js"></script>
+
+  <script>
+
+    document.body.addEventListener("click", function(){
+
+      let music = document.getElementById("bgMusic");
+
+      music.volume = 0.3;
+
+      music.play();
+
+    }, { once:true });
+
+  </script>
+
+</body>
+</html>
